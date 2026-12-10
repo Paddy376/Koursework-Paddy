@@ -1,10 +1,19 @@
 import sqlite3
+from logging import exception
+
+"""
+Question handling
+"""
+
 def question_handle(question,options,answer):
 
     print(f"{question}")
     print(f"{options}")
     user_answer = int(input(f"Name your answer: "))
     return user_answer == answer
+"""
+Database Functions
+"""
 
 def db_get(id):
     con = sqlite3.connect("./data/quiz.db")
@@ -13,10 +22,25 @@ def db_get(id):
     con.close()
     print(f"{entry}")
 
+
+#Data Base Navigation
+
 def db_add_question(question:str,options,answer:int,id:int=None):
     con = sqlite3.connect("./data/quiz.db")
     c = con.cursor()
-    c.execute(f"INSERT INTO quiz(Question,Options,Answer) VALUES (?,?,?) ",(question,options,answer))
+
+
+    try:
+        c.execute(f"INSERT INTO quiz(id,Question,Options,Answer) "
+                  f"VALUES (?,?,?,?) ",
+            (id,question,options,answer))
+    except:
+        c.execute(
+            f"INSERT INTO quiz(Question,Options,Answer) "
+            f"VALUES (?,?,?) ",
+            (question, options, answer)
+        )
+
     con.commit()
     con.close()
 

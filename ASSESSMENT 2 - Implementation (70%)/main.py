@@ -7,7 +7,9 @@ import sqlite3
 def main():
     quiz.db_get(3)
     quiz.db_delete_question(4)
-    quiz.db_add_question('asdf', 'VBNM',1)
+    quiz.db_add_question('asdf', 'VBNM',1,420)
+    quiz.db_add_question('asdf', 'VBNM', 1, 2)
+    quiz.db_add_question('asdf', 'VBNM', 1)
     #print(quiz.Handles("s"))
     exit(1)
 
