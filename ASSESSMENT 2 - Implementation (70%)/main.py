@@ -1,19 +1,18 @@
 import math
 import quiz
 import sqlite3
-import pandas as pd
+#import pandas as pd
 #quiz.c.execute("INSERT INTO quiz(Question,Options,Answer) VALUES ('question?','a,b,c,d','answer.')")
 
 def main():
-
-    quiz.con.commit()
-    print(quiz.c.execute("SELECT * FROM quiz ORDER BY id").fetchall())
-    quiz.con.close()
+    quiz.db_get(3)
+    quiz.db_delete_question(4)
+    #quiz.db_add_question('asdf', 'VBNM',1)
     #print(quiz.Handles("s"))
     exit(1)
 
 
-print(quiz.db_ask(2))
+print(quiz.db_get(2))
 
 if __name__ == '__main__':
     main()

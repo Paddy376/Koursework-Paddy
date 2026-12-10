@@ -1,6 +1,6 @@
 from .handles import *
 
-__all__ = ['question_handle']
+__all__ = ['question_handle','db_add_question','db_get','db_delete_question']
 __version__ = '0.1.0'
 
 
@@ -18,5 +18,6 @@ with con:
             )
         ''')
         con.commit()
+con.close()
 
 
