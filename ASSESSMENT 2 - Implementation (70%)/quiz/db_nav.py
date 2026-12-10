@@ -1,16 +1,7 @@
 import sqlite3
-from logging import exception
 
-"""
-Question handling
-"""
 
-def question_handle(question,options,answer):
 
-    print(f"{question}")
-    print(f"{options}")
-    user_answer = int(input(f"Name your answer: "))
-    return user_answer == answer
 """
 Database Functions
 """
@@ -20,7 +11,7 @@ def db_get(id):
     cur = con.cursor()
     entry = cur.execute(f"SELECT * FROM quiz WHERE id = {id}").fetchone()
     con.close()
-    print(f"{entry}")
+    return entry
 
 
 #Data Base Navigation
