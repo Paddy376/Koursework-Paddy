@@ -13,10 +13,10 @@ def db_get(id):
     con.close()
     print(f"{entry}")
 
-def db_add_question(question:str,options,answer:int):
+def db_add_question(question:str,options,answer:int,id:int=None):
     con = sqlite3.connect("./data/quiz.db")
     c = con.cursor()
-    c.execute(f"""INSERT INTO quiz(Question,Options,Answer) VALUES (question,options,answer)""")
+    c.execute(f"INSERT INTO quiz(Question,Options,Answer) VALUES (?,?,?) ",(question,options,answer))
     con.commit()
     con.close()
 
