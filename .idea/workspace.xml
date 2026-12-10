@@ -1,4 +1,244 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="PropertiesComponent">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="22b5de3e-b842-4d5e-8e87-221249704022" name="Changes" comment="Updated db_add_question to handle ID contradictions">
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/quiz_code.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/code.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/code.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/handles.py" beforeDir="false" afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/db_nav.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseLocalColorSettings">
+    <colors>
+      <entry key="ffcf91ce-f149-42a7-8a47-a588147749bb" value="" />
+    </colors>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="SET_USER_NAME_GLOBALLY" value="false" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Paddy376"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Paddy376/Koursework-Paddy.git",
+    "accountId": "790b73ad-489b-4844-a0d4-e026a214bf6e"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000245346422436" />
+      <entry key="S5" value="1.0152216349247534" />
+      <entry key="S10" value="1.161293411887841" />
+      <entry key="S30" value="2.1051465115341723" />
+      <entry key="S60" value="3.234993980659288" />
+      <entry key="M2" value="5.5206784970569895" />
+      <entry key="M5" value="13.299740346979052" />
+      <entry key="M10" value="25.5541417044801" />
+      <entry key="M15" value="36.75996373898486" />
+      <entry key="M30" value="62.966089266864245" />
+      <entry key="H1" value="90.72508425550711" />
+      <entry key="H2" value="112.01593648345111" />
+      <entry key="H4" value="125.37270526187008" />
+      <entry key="D1" value="138.22030201815383" />
+      <entry key="W1" value="140.59836177968018" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="2.8411845821093242E-89" />
+      <entry key="S5" value="3.956666249832076E-36" />
+      <entry key="S10" value="2.3309219236117013E-18" />
+      <entry key="S30" value="1.973015758299405E-6" />
+      <entry key="S60" value="0.001968344583336929" />
+      <entry key="M2" value="0.06259763320453347" />
+      <entry key="M5" value="0.5097155162609591" />
+      <entry key="M10" value="1.2731749454014671" />
+      <entry key="M15" value="2.097796493909253" />
+      <entry key="M30" value="4.169351693141418" />
+      <entry key="H1" value="6.323296280800661" />
+      <entry key="H2" value="7.914200192326944" />
+      <entry key="H4" value="8.88618461967473" />
+      <entry key="D1" value="9.803635717222491" />
+      <entry key="W1" value="9.971672929337698" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9726549474122855" />
+      <entry key="MS500" value="0.9944701686732144" />
+      <entry key="S2" value="0.9986391667502109" />
+      <entry key="S5" value="1.0146586701658133" />
+      <entry key="S10" value="1.1609626838667264" />
+      <entry key="S30" value="2.1035241829507494" />
+      <entry key="S60" value="3.23216887448459" />
+      <entry key="M2" value="5.570585926523264" />
+      <entry key="M5" value="13.78222428672624" />
+      <entry key="M10" value="26.79771613481067" />
+      <entry key="M15" value="38.82894728827994" />
+      <entry key="M30" value="67.11112545564919" />
+      <entry key="H1" value="97.03137926773786" />
+      <entry key="H2" value="119.91987917953885" />
+      <entry key="H4" value="134.25322752203053" />
+      <entry key="D1" value="148.02291027081748" />
+      <entry key="W1" value="150.56988573956528" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NHnep1AgrnqkThzMljjaQllfsn" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "Assigment-2",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/paddy/PycharmProjects/Koursework-Paddy/ASSESSMENT 2 - Implementation (70%)",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\paddy\PycharmProjects\Koursework-Paddy\ASSESSMENT 2 - Implementation (70%)" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="code" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="22b5de3e-b842-4d5e-8e87-221249704022" name="Changes" comment="" />
+      <created>1796912957365</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796912957365</updated>
+      <workItem from="1796912958585" duration="4693000" />
+    </task>
+    <task id="LOCAL-00001" summary="Begun Assignment 2, very rough question handle function, working SQL database made.">
+      <option name="closed" value="true" />
+      <created>1796913293632</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796913293632</updated>
+    </task>
+    <task id="LOCAL-00002" summary="implemented some Database navigations functions">
+      <option name="closed" value="true" />
+      <created>1796915940753</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796915940753</updated>
+    </task>
+    <task id="LOCAL-00003" summary="fixed db_add_question">
+      <option name="closed" value="true" />
+      <created>1796916502168</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796916502168</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Updated db_add_question to handle ID contradictions">
+      <option name="closed" value="true" />
+      <created>1796917178026</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796917178026</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Begun Assignment 2, very rough question handle function, working SQL database made." />
+    <MESSAGE value="implemented some Database navigations functions" />
+    <MESSAGE value="fixed db_add_question" />
+    <MESSAGE value="Updated db_add_question to handle ID contradictions" />
+    <option name="LAST_COMMIT_MESSAGE" value="Updated db_add_question to handle ID contradictions" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Koursework_Paddy$main.coverage" NAME="main Coverage Results" MODIFIED="1796917427103" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)" />
+  </component>
 </project>

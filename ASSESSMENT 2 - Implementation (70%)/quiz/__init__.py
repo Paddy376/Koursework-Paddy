@@ -1,7 +1,8 @@
 from .db_nav import *
+from .quiz_code import *
 
 __all__ = ['question_handle','db_add_question','db_get','db_delete_question']
-__version__ = '0.1.0'
+__version__ = '0.2.0'
 
 
 import sqlite3
