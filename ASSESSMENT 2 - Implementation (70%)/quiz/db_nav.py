@@ -66,6 +66,6 @@ def get_options(id:int) -> str:
     frame = db_get(id)
     return frame[2]
 
-def get_answer(id:int) -> str:
+def get_answer(id:int) -> int:
     frame = db_get(id)
     return frame[3]

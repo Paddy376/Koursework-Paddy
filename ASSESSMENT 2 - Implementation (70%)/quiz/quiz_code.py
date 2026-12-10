@@ -25,13 +25,20 @@ def answer_handle(answer:int) -> bool:
 
 def start_quiz():
     n = no_q()
+    score = 0
     print(f"Welcome to the quiz!\n"
           f"There are {n} questions.\n"
           f"Good luck!")
-    for i in range(0,n-1):
-
-        print(f"{i+1}.")
-        answer_handle(1)
+    for i in range(1,n):
+        credit = False
+        print(f"{i+1}. {get_question(i)}\n"
+              f"{get_options(i)}")
+        credit = answer_handle(get_answer(i))
+        if credit:
+            score += 1
+            print(f"Correct! Your score is {score}/{n}")
+        else:
+            print(f"Incorrect. Your score is {score}/{n}")
 
 
 
