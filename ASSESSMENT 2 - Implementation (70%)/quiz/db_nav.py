@@ -57,3 +57,15 @@ def no_q() -> int:
     con.close()
 
     return n
+
+def get_question(id:int) -> str:
+    frame = db_get(id)
+    return frame[1]
+
+def get_options(id:int) -> str:
+    frame = db_get(id)
+    return frame[2]
+
+def get_answer(id:int) -> str:
+    frame = db_get(id)
+    return frame[3]

@@ -1,4 +1,4 @@
-from .db_nav import no_q as no_q
+
 from .db_nav import *
 """
 Question handling
@@ -16,6 +16,8 @@ def answer_handle(answer:int) -> bool:
         except:
             print("Please enter a number!")
     return user_input==answer
+
+
 #
 #             This is the main Quiz Function!
 #
