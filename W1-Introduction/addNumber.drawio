@@ -1,0 +1,22 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
+    <mxGraphModel dx="843" dy="620" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="eCHSqqDTO7mEexw14XCo-3" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="eCHSqqDTO7mEexw14XCo-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="eCHSqqDTO7mEexw14XCo-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eCHSqqDTO7mEexw14XCo-1" parent="WIyWlLk6GJQsqaUBKTNV-1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fontSize=13;fontColor=#0000CC;" value="&lt;b&gt;START&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="150" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="eCHSqqDTO7mEexw14XCo-2" parent="WIyWlLk6GJQsqaUBKTNV-1" style="shape=internalStorage;whiteSpace=wrap;html=1;dx=15;dy=15;rounded=1;arcSize=8;strokeWidth=2;roundedPerimeter=1;" value="&lt;b style=&quot;color: rgb(0, 0, 204);&quot;&gt;DECLARE&lt;/b&gt; a,b,sum AS Integer" vertex="1">
+          <mxGeometry height="80" width="100" x="150" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="uOWSBDlRRqDj0_jG8o4E-0" parent="WIyWlLk6GJQsqaUBKTNV-1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" value="" vertex="1">
+          <mxGeometry height="60" width="100" x="140" y="240" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
