@@ -4,15 +4,12 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="22b5de3e-b842-4d5e-8e87-221249704022" name="Changes" comment="Updated db_add_question to handle ID contradictions">
-      <change afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/quiz_code.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/code.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/code.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="22b5de3e-b842-4d5e-8e87-221249704022" name="Changes" comment="Added data type redundancy">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/main.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/handles.py" beforeDir="false" afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/db_nav.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/db_nav.py" beforeDir="false" afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/db_nav.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/quiz_code.py" beforeDir="false" afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/quiz_code.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -54,61 +51,61 @@
 }]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000245346422436" />
-      <entry key="S5" value="1.0152216349247534" />
-      <entry key="S10" value="1.161293411887841" />
-      <entry key="S30" value="2.1051465115341723" />
-      <entry key="S60" value="3.234993980659288" />
-      <entry key="M2" value="5.5206784970569895" />
-      <entry key="M5" value="13.299740346979052" />
-      <entry key="M10" value="25.5541417044801" />
-      <entry key="M15" value="36.75996373898486" />
-      <entry key="M30" value="62.966089266864245" />
-      <entry key="H1" value="90.72508425550711" />
-      <entry key="H2" value="112.01593648345111" />
-      <entry key="H4" value="125.37270526187008" />
-      <entry key="D1" value="138.22030201815383" />
-      <entry key="W1" value="140.59836177968018" />
+      <entry key="MS100" value="1.0917433949678298E-19" />
+      <entry key="MS500" value="1.612964493665484E-4" />
+      <entry key="S2" value="0.11670030941959152" />
+      <entry key="S5" value="0.5277613640903548" />
+      <entry key="S10" value="0.9941559129959792" />
+      <entry key="S30" value="1.9802864506820421" />
+      <entry key="S60" value="3.0224856985250987" />
+      <entry key="M2" value="4.7227864214044235" />
+      <entry key="M5" value="13.40158421812917" />
+      <entry key="M10" value="33.09603419650091" />
+      <entry key="M15" value="51.53561876427859" />
+      <entry key="M30" value="93.99280845108379" />
+      <entry key="H1" value="141.88024071815053" />
+      <entry key="H2" value="181.81977173071368" />
+      <entry key="H4" value="208.4010615192107" />
+      <entry key="D1" value="235.08387030840444" />
+      <entry key="W1" value="240.14204762099203" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="2.8411845821093242E-89" />
-      <entry key="S5" value="3.956666249832076E-36" />
-      <entry key="S10" value="2.3309219236117013E-18" />
-      <entry key="S30" value="1.973015758299405E-6" />
-      <entry key="S60" value="0.001968344583336929" />
-      <entry key="M2" value="0.06259763320453347" />
-      <entry key="M5" value="0.5097155162609591" />
-      <entry key="M10" value="1.2731749454014671" />
-      <entry key="M15" value="2.097796493909253" />
-      <entry key="M30" value="4.169351693141418" />
-      <entry key="H1" value="6.323296280800661" />
-      <entry key="H2" value="7.914200192326944" />
-      <entry key="H4" value="8.88618461967473" />
-      <entry key="D1" value="9.803635717222491" />
-      <entry key="W1" value="9.971672929337698" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000000000000767" />
+      <entry key="S2" value="1.0009382660251651" />
+      <entry key="S5" value="1.067163928113752" />
+      <entry key="S10" value="1.327451240440547" />
+      <entry key="S30" value="2.250850149123675" />
+      <entry key="S60" value="3.0452517995354245" />
+      <entry key="M2" value="3.8379686501675923" />
+      <entry key="M5" value="5.457126481369295" />
+      <entry key="M10" value="7.59171404118527" />
+      <entry key="M15" value="9.14725382296935" />
+      <entry key="M30" value="12.379616583731789" />
+      <entry key="H1" value="15.90329925688419" />
+      <entry key="H2" value="18.793790303469468" />
+      <entry key="H4" value="20.694174764731457" />
+      <entry key="D1" value="22.58351572057968" />
+      <entry key="W1" value="22.93965541761767" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9726549474122855" />
-      <entry key="MS500" value="0.9944701686732144" />
-      <entry key="S2" value="0.9986391667502109" />
-      <entry key="S5" value="1.0146586701658133" />
-      <entry key="S10" value="1.1609626838667264" />
-      <entry key="S30" value="2.1035241829507494" />
-      <entry key="S60" value="3.23216887448459" />
-      <entry key="M2" value="5.570585926523264" />
-      <entry key="M5" value="13.78222428672624" />
-      <entry key="M10" value="26.79771613481067" />
-      <entry key="M15" value="38.82894728827994" />
-      <entry key="M30" value="67.11112545564919" />
-      <entry key="H1" value="97.03137926773786" />
-      <entry key="H2" value="119.91987917953885" />
-      <entry key="H4" value="134.25322752203053" />
-      <entry key="D1" value="148.02291027081748" />
-      <entry key="W1" value="150.56988573956528" />
+      <entry key="MS100" value="1.451668841556055E-4" />
+      <entry key="MS500" value="0.1707688222830583" />
+      <entry key="S2" value="0.7062566090352329" />
+      <entry key="S5" value="1.300046308905261" />
+      <entry key="S10" value="2.0811719993969438" />
+      <entry key="S30" value="4.070758689346878" />
+      <entry key="S60" value="5.947429465976515" />
+      <entry key="M2" value="8.47799130003846" />
+      <entry key="M5" value="18.8007876003143" />
+      <entry key="M10" value="40.63695943347731" />
+      <entry key="M15" value="60.63634751695165" />
+      <entry key="M30" value="106.33469896993951" />
+      <entry key="H1" value="157.75659849997578" />
+      <entry key="H2" value="200.5967862674168" />
+      <entry key="H4" value="229.08576581639278" />
+      <entry key="D1" value="257.66562870134806" />
+      <entry key="W1" value="263.0814471805847" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -191,7 +188,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796912957365</updated>
-      <workItem from="1796912958585" duration="4693000" />
+      <workItem from="1796912958585" duration="6661000" />
     </task>
     <task id="LOCAL-00001" summary="Begun Assignment 2, very rough question handle function, working SQL database made.">
       <option name="closed" value="true" />
@@ -225,7 +222,31 @@
       <option name="project" value="LOCAL" />
       <updated>1796917178026</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Split handles.py into seperate DB and Quiz code files">
+      <option name="closed" value="true" />
+      <created>1796917831561</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796917831561</updated>
+    </task>
+    <task id="LOCAL-00006" summary="formatting">
+      <option name="closed" value="true" />
+      <created>1796917927634</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796917927634</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Added data type redundancy">
+      <option name="closed" value="true" />
+      <created>1796918235254</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796918235254</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -236,9 +257,12 @@
     <MESSAGE value="implemented some Database navigations functions" />
     <MESSAGE value="fixed db_add_question" />
     <MESSAGE value="Updated db_add_question to handle ID contradictions" />
-    <option name="LAST_COMMIT_MESSAGE" value="Updated db_add_question to handle ID contradictions" />
+    <MESSAGE value="Split handles.py into seperate DB and Quiz code files" />
+    <MESSAGE value="formatting" />
+    <MESSAGE value="Added data type redundancy" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added data type redundancy" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/Koursework_Paddy$main.coverage" NAME="main Coverage Results" MODIFIED="1796917427103" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)" />
+    <SUITE FILE_PATH="coverage/Koursework_Paddy$main.coverage" NAME="main Coverage Results" MODIFIED="1796919563517" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)" />
   </component>
 </project>

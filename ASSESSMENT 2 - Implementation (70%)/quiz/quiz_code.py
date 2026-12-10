@@ -1,6 +1,14 @@
+
+
 """
 Question handling
 """
+def start_quiz():
+
+
+
+    return
+
 
 def question_handle(question,options,answer):
 
