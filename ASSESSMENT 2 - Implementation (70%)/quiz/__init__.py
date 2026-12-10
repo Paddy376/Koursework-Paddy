@@ -13,9 +13,9 @@ with con:
         c = con.cursor()
         c.execute('''CREATE TABLE IF NOT EXISTS quiz (
                 id INTEGER PRIMARY KEY,
-                Question STRING NOT NULL,
-                Options STRING NOT NULL,
-                Answer STRING NOT NULL
+                Question STRING ,
+                Options LIST ,
+                Answer INTEGER NOT NULL
             )
         ''')
         con.commit()

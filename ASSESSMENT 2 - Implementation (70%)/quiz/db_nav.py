@@ -16,7 +16,7 @@ def db_get(id):
 
 #Data Base Navigation
 
-def db_add_question(question:str,options,answer:int,id:int=None):
+def db_add_question(question:str,options:list[str],answer:int,id:int=None):
     con = sqlite3.connect("./data/quiz.db")
     c = con.cursor()
 
