@@ -1,7 +1,7 @@
 from .db_nav import *
 from .quiz_code import *
 
-__all__ = ['no_q','question_handle','db_add_question','db_get','db_delete_question']
+__all__ = ['start_quiz','no_q','answer_handle','db_add_question','db_get','db_delete_question']
 __version__ = '0.2.0'
 
 

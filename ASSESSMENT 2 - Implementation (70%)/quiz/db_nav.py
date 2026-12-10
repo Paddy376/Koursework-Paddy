@@ -4,7 +4,7 @@ import sqlite3
 Database Functions
 """
 
-def db_get(id):
+def db_get(id) -> tuple:
     con = sqlite3.connect("./data/quiz.db")
     cur = con.cursor()
     entry = cur.execute(f"SELECT * FROM quiz WHERE id = {id}").fetchone()
@@ -14,7 +14,7 @@ def db_get(id):
 
 #Data Base Navigation
 
-def db_add_question(question:str,options:str,answer:int,id:int=None):
+def db_add_question(question:str,options:str,answer:int,id:int=None)-> None:
     con = sqlite3.connect("./data/quiz.db")
     c = con.cursor()
 
@@ -33,7 +33,7 @@ def db_add_question(question:str,options:str,answer:int,id:int=None):
     con.commit()
     con.close()
 
-def db_delete_question(id:int):
+def db_delete_question(id:int) -> None:
     con = sqlite3.connect("./data/quiz.db")
     c = con.cursor()
     c.execute(f"""DELETE FROM quiz WHERE id = {id}""")
@@ -44,7 +44,7 @@ def db_delete_question(id:int):
 
 #Misc functions
 
-def no_q():
+def no_q() -> int:
     n = 0
     con = sqlite3.connect("./data/quiz.db")
     c = con.cursor()

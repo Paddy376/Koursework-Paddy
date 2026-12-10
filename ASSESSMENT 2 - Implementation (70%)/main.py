@@ -16,7 +16,7 @@ quiz.db_add_question("question bla blab la?",
 
 print(quiz.no_q())
 def main():
-
+    quiz.start_quiz()
     exit(1)
 
 
