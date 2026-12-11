@@ -1,7 +1,8 @@
-from .handles import *
+from .db_nav import *
+from .quiz_code import *
 
-__all__ = ['question_handle']
-__version__ = '0.1.0'
+__all__ = ['start_quiz','no_q','answer_handle','db_add_question','db_get','db_delete_question']
+__version__ = '0.2.0'
 
 
 import sqlite3
@@ -12,11 +13,13 @@ with con:
         c = con.cursor()
         c.execute('''CREATE TABLE IF NOT EXISTS quiz (
                 id INTEGER PRIMARY KEY,
-                Question STRING NOT NULL,
-                Options STRING NOT NULL,
-                Answer STRING NOT NULL
+                Question STRING ,
+                Options STRING ,
+                Answer INTEGER NOT NULL
             )
         ''')
         con.commit()
+con.close()
+
 
 

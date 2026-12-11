@@ -1,4 +1,305 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="PropertiesComponent">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="22b5de3e-b842-4d5e-8e87-221249704022" name="Changes" comment="Completed Quiz main loop, quiz is now playable!">
+      <change afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/quiz_code.py" beforeDir="false" afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/quiz_code.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseLocalColorSettings">
+    <colors>
+      <entry key="ffcf91ce-f149-42a7-8a47-a588147749bb" value="" />
+    </colors>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="SET_USER_NAME_GLOBALLY" value="false" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Paddy376&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Paddy376/Koursework-Paddy.git&quot;,
+    &quot;accountId&quot;: &quot;790b73ad-489b-4844-a0d4-e026a214bf6e&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000073991162" />
+      <entry key="MS500" value="1.0245515938472773" />
+      <entry key="S2" value="1.6353873118782682" />
+      <entry key="S5" value="2.591753666395622" />
+      <entry key="S10" value="3.4672296547005423" />
+      <entry key="S30" value="5.865112242418908" />
+      <entry key="S60" value="11.205285360324737" />
+      <entry key="M2" value="21.50501244422106" />
+      <entry key="M5" value="45.35728009016408" />
+      <entry key="M10" value="78.17158385211438" />
+      <entry key="M15" value="106.58754090819714" />
+      <entry key="M30" value="176.47515819518776" />
+      <entry key="H1" value="269.03804767539515" />
+      <entry key="H2" value="359.9126782060145" />
+      <entry key="H4" value="427.7195492378313" />
+      <entry key="D1" value="501.76808034031893" />
+      <entry key="W1" value="516.48273284575" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="4.672233272028812E-214" />
+      <entry key="S5" value="4.653822419520091E-86" />
+      <entry key="S10" value="2.1573382812236153E-43" />
+      <entry key="S30" value="6.262905768566222E-15" />
+      <entry key="S60" value="1.0006899872850984E-7" />
+      <entry key="M2" value="4.944040710805095E-4" />
+      <entry key="M5" value="0.10998515330650518" />
+      <entry key="M10" value="0.98754621594477" />
+      <entry key="M15" value="2.4703209216488395" />
+      <entry key="M30" value="7.605456862036561" />
+      <entry key="H1" value="15.298970874341023" />
+      <entry key="H2" value="22.916527327586557" />
+      <entry key="H4" value="28.536931248011424" />
+      <entry key="D1" value="34.60002686724236" />
+      <entry key="W1" value="35.79574119425613" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9592641264723394" />
+      <entry key="MS500" value="1.0160974943190422" />
+      <entry key="S2" value="1.6321261691237072" />
+      <entry key="S5" value="2.5897057806634063" />
+      <entry key="S10" value="3.465867912107642" />
+      <entry key="S30" value="5.864344878313761" />
+      <entry key="S60" value="11.204539585712897" />
+      <entry key="M2" value="21.50466390734128" />
+      <entry key="M5" value="45.462721609651084" />
+      <entry key="M10" value="79.14340358750984" />
+      <entry key="M15" value="109.03431297022865" />
+      <entry key="M30" value="184.04831126256715" />
+      <entry key="H1" value="284.3057833205" />
+      <entry key="H2" value="382.8060195665475" />
+      <entry key="H4" value="456.2420617008288" />
+      <entry key="D1" value="536.3651915791366" />
+      <entry key="W1" value="552.2780430154454" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NHnep1AgrnqkThzMljjaQllfsn" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Assigment-2&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/paddy/PycharmProjects/Koursework-Paddy/ASSESSMENT 2 - Implementation (70%)&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\paddy\PycharmProjects\Koursework-Paddy\ASSESSMENT 2 - Implementation (70%)" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="code" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="22b5de3e-b842-4d5e-8e87-221249704022" name="Changes" comment="" />
+      <created>1796912957365</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796912957365</updated>
+      <workItem from="1796912958585" duration="10779000" />
+      <workItem from="1796980434900" duration="1248000" />
+    </task>
+    <task id="LOCAL-00001" summary="Begun Assignment 2, very rough question handle function, working SQL database made.">
+      <option name="closed" value="true" />
+      <created>1796913293632</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796913293632</updated>
+    </task>
+    <task id="LOCAL-00002" summary="implemented some Database navigations functions">
+      <option name="closed" value="true" />
+      <created>1796915940753</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796915940753</updated>
+    </task>
+    <task id="LOCAL-00003" summary="fixed db_add_question">
+      <option name="closed" value="true" />
+      <created>1796916502168</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796916502168</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Updated db_add_question to handle ID contradictions">
+      <option name="closed" value="true" />
+      <created>1796917178026</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796917178026</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Split handles.py into seperate DB and Quiz code files">
+      <option name="closed" value="true" />
+      <created>1796917831561</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796917831561</updated>
+    </task>
+    <task id="LOCAL-00006" summary="formatting">
+      <option name="closed" value="true" />
+      <created>1796917927634</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796917927634</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Added data type redundancy">
+      <option name="closed" value="true" />
+      <created>1796918235254</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796918235254</updated>
+    </task>
+    <task id="LOCAL-00008" summary="created misc function for calculating number of entries in DB">
+      <option name="closed" value="true" />
+      <created>1796919819488</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1796919819488</updated>
+    </task>
+    <task id="LOCAL-00009" summary="made the quiz answer_handling function and made main quiz loop">
+      <option name="closed" value="true" />
+      <created>1796921404240</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1796921404240</updated>
+    </task>
+    <task id="LOCAL-00010" summary="made the quiz misc functions for retriving DB entries">
+      <option name="closed" value="true" />
+      <created>1796921840921</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1796921840921</updated>
+    </task>
+    <task id="LOCAL-00011" summary="Completed Quiz main loop, quiz is now playable!">
+      <option name="closed" value="true" />
+      <created>1796922593305</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1796922593305</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Begun Assignment 2, very rough question handle function, working SQL database made." />
+    <MESSAGE value="implemented some Database navigations functions" />
+    <MESSAGE value="fixed db_add_question" />
+    <MESSAGE value="Updated db_add_question to handle ID contradictions" />
+    <MESSAGE value="Split handles.py into seperate DB and Quiz code files" />
+    <MESSAGE value="formatting" />
+    <MESSAGE value="Added data type redundancy" />
+    <MESSAGE value="created misc function for calculating number of entries in DB" />
+    <MESSAGE value="made the quiz answer_handling function and made main quiz loop" />
+    <MESSAGE value="made the quiz misc functions for retriving DB entries" />
+    <MESSAGE value="Completed Quiz main loop, quiz is now playable!" />
+    <option name="LAST_COMMIT_MESSAGE" value="Completed Quiz main loop, quiz is now playable!" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Koursework_Paddy$main.coverage" NAME="main Coverage Results" MODIFIED="1796980579237" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)" />
+  </component>
 </project>

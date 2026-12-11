@@ -1,19 +1,26 @@
 import math
 import quiz
 import sqlite3
-import pandas as pd
-#quiz.c.execute("INSERT INTO quiz(Question,Options,Answer) VALUES ('question?','a,b,c,d','answer.')")
+
+"""
+quiz.db_add_question("question bla blab la?",
+    "1)option1,2)option2,3)option3",
+    1)
+quiz.db_add_question("question bla blab la?",
+    "1)option1,2)option2,3)option3",
+    3)
+quiz.db_add_question("question bla blab la?",
+    "1)option1,2)option2,3)option3",
+    3,3)
+"""
+
 
 def main():
-
-    quiz.con.commit()
-    print(quiz.c.execute("SELECT * FROM quiz ORDER BY id").fetchall())
-    quiz.con.close()
-    #print(quiz.Handles("s"))
+    quiz.start_quiz()
     exit(1)
 
 
-print(quiz.db_ask(2))
+
 
 if __name__ == '__main__':
     main()
