@@ -4,11 +4,10 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="22b5de3e-b842-4d5e-8e87-221249704022" name="Changes" comment="created misc function for calculating number of entries in DB">
+    <list default="true" id="22b5de3e-b842-4d5e-8e87-221249704022" name="Changes" comment="Completed Quiz main loop, quiz is now playable!">
+      <change afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/db_nav.py" beforeDir="false" afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/db_nav.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/quiz_code.py" beforeDir="false" afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/quiz_code.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -37,106 +36,107 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
     <option name="SET_USER_NAME_GLOBALLY" value="false" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Paddy376"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Paddy376&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Paddy376/Koursework-Paddy.git",
-    "accountId": "790b73ad-489b-4844-a0d4-e026a214bf6e"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Paddy376/Koursework-Paddy.git&quot;,
+    &quot;accountId&quot;: &quot;790b73ad-489b-4844-a0d4-e026a214bf6e&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000001644326357" />
-      <entry key="S2" value="1.0202494298605405" />
-      <entry key="S5" value="1.2515265139538414" />
-      <entry key="S10" value="1.8677980864841608" />
-      <entry key="S30" value="4.193889118985172" />
-      <entry key="S60" value="6.609139405445914" />
-      <entry key="M2" value="10.124599231476456" />
-      <entry key="M5" value="21.17914248817571" />
-      <entry key="M10" value="42.57495527999497" />
-      <entry key="M15" value="63.472876101563266" />
-      <entry key="M30" value="116.07472603998285" />
-      <entry key="H1" value="181.88044864993506" />
-      <entry key="H2" value="241.51150028806182" />
-      <entry key="H4" value="283.39953297593473" />
-      <entry key="D1" value="327.0971255729872" />
-      <entry key="W1" value="335.5591834609108" />
+      <entry key="MS100" value="1.0000000073991162" />
+      <entry key="MS500" value="1.0245515938472773" />
+      <entry key="S2" value="1.6353873118782682" />
+      <entry key="S5" value="2.591753666395622" />
+      <entry key="S10" value="3.4672296547005423" />
+      <entry key="S30" value="5.865112242418908" />
+      <entry key="S60" value="11.205285360324737" />
+      <entry key="M2" value="21.50501244422106" />
+      <entry key="M5" value="45.35728009016408" />
+      <entry key="M10" value="78.17158385211438" />
+      <entry key="M15" value="106.58754090819714" />
+      <entry key="M30" value="176.47515819518776" />
+      <entry key="H1" value="269.03804767539515" />
+      <entry key="H2" value="359.9126782060145" />
+      <entry key="H4" value="427.7195492378313" />
+      <entry key="D1" value="501.76808034031893" />
+      <entry key="W1" value="516.48273284575" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="5.323894071862615E-188" />
-      <entry key="MS500" value="3.6100051270671146E-38" />
-      <entry key="S2" value="6.108739516144293E-10" />
-      <entry key="S5" value="3.0564578768529997E-4" />
-      <entry key="S10" value="0.024640438286672856" />
-      <entry key="S30" value="0.48491083704891114" />
-      <entry key="S60" value="1.1370725274639095" />
-      <entry key="M2" value="2.04509872586608" />
-      <entry key="M5" value="3.840563426956512" />
-      <entry key="M10" value="6.419293900568814" />
-      <entry key="M15" value="8.792932915025204" />
-      <entry key="M30" value="14.171518397535515" />
-      <entry key="H1" value="20.178614342142687" />
-      <entry key="H2" value="25.26305031003099" />
-      <entry key="H4" value="28.706397610346677" />
-      <entry key="D1" value="32.21494013717915" />
-      <entry key="W1" value="32.88599071524939" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="4.672233272028812E-214" />
+      <entry key="S5" value="4.653822419520091E-86" />
+      <entry key="S10" value="2.1573382812236153E-43" />
+      <entry key="S30" value="6.262905768566222E-15" />
+      <entry key="S60" value="1.0006899872850984E-7" />
+      <entry key="M2" value="4.944040710805095E-4" />
+      <entry key="M5" value="0.10998515330650518" />
+      <entry key="M10" value="0.98754621594477" />
+      <entry key="M15" value="2.4703209216488395" />
+      <entry key="M30" value="7.605456862036561" />
+      <entry key="H1" value="15.298970874341023" />
+      <entry key="H2" value="22.916527327586557" />
+      <entry key="H4" value="28.536931248011424" />
+      <entry key="D1" value="34.60002686724236" />
+      <entry key="W1" value="35.79574119425613" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="7.629394531250002E-6" />
-      <entry key="MS500" value="0.09473229086104414" />
-      <entry key="S2" value="0.5633955547320482" />
-      <entry key="S5" value="0.9645347527180717" />
-      <entry key="S10" value="1.6345208015126296" />
-      <entry key="S30" value="4.465064051369179" />
-      <entry key="S60" value="7.587796538794372" />
-      <entry key="M2" value="12.061489187005424" />
-      <entry key="M5" value="24.947751873377573" />
-      <entry key="M10" value="48.93396781601037" />
-      <entry key="M15" value="72.21041045964911" />
-      <entry key="M30" value="130.19986564193766" />
-      <entry key="H1" value="202.02443656470382" />
-      <entry key="H2" value="266.7521566927987" />
-      <entry key="H4" value="312.0929753404462" />
-      <entry key="D1" value="359.3096042578103" />
-      <entry key="W1" value="368.4448142331827" />
+      <entry key="MS100" value="0.9592641264723394" />
+      <entry key="MS500" value="1.0160974943190422" />
+      <entry key="S2" value="1.6321261691237072" />
+      <entry key="S5" value="2.5897057806634063" />
+      <entry key="S10" value="3.465867912107642" />
+      <entry key="S30" value="5.864344878313761" />
+      <entry key="S60" value="11.204539585712897" />
+      <entry key="M2" value="21.50466390734128" />
+      <entry key="M5" value="45.462721609651084" />
+      <entry key="M10" value="79.14340358750984" />
+      <entry key="M15" value="109.03431297022865" />
+      <entry key="M30" value="184.04831126256715" />
+      <entry key="H1" value="284.3057833205" />
+      <entry key="H2" value="382.8060195665475" />
+      <entry key="H4" value="456.2420617008288" />
+      <entry key="D1" value="536.3651915791366" />
+      <entry key="W1" value="552.2780430154454" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 3,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3NHnep1AgrnqkThzMljjaQllfsn" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python.main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "Assigment-2",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "C:/Users/paddy/PycharmProjects/Koursework-Paddy/ASSESSMENT 2 - Implementation (70%)",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Assigment-2&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/paddy/PycharmProjects/Koursework-Paddy/ASSESSMENT 2 - Implementation (70%)&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\paddy\PycharmProjects\Koursework-Paddy\ASSESSMENT 2 - Implementation (70%)" />
@@ -188,7 +188,8 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796912957365</updated>
-      <workItem from="1796912958585" duration="8400000" />
+      <workItem from="1796912958585" duration="10779000" />
+      <workItem from="1796980434900" duration="1248000" />
     </task>
     <task id="LOCAL-00001" summary="Begun Assignment 2, very rough question handle function, working SQL database made.">
       <option name="closed" value="true" />
@@ -254,7 +255,31 @@
       <option name="project" value="LOCAL" />
       <updated>1796919819488</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="made the quiz answer_handling function and made main quiz loop">
+      <option name="closed" value="true" />
+      <created>1796921404240</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1796921404240</updated>
+    </task>
+    <task id="LOCAL-00010" summary="made the quiz misc functions for retriving DB entries">
+      <option name="closed" value="true" />
+      <created>1796921840921</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1796921840921</updated>
+    </task>
+    <task id="LOCAL-00011" summary="Completed Quiz main loop, quiz is now playable!">
+      <option name="closed" value="true" />
+      <created>1796922593305</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1796922593305</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -269,9 +294,12 @@
     <MESSAGE value="formatting" />
     <MESSAGE value="Added data type redundancy" />
     <MESSAGE value="created misc function for calculating number of entries in DB" />
-    <option name="LAST_COMMIT_MESSAGE" value="created misc function for calculating number of entries in DB" />
+    <MESSAGE value="made the quiz answer_handling function and made main quiz loop" />
+    <MESSAGE value="made the quiz misc functions for retriving DB entries" />
+    <MESSAGE value="Completed Quiz main loop, quiz is now playable!" />
+    <option name="LAST_COMMIT_MESSAGE" value="Completed Quiz main loop, quiz is now playable!" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/Koursework_Paddy$main.coverage" NAME="main Coverage Results" MODIFIED="1796921338208" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)" />
+    <SUITE FILE_PATH="coverage/Koursework_Paddy$main.coverage" NAME="main Coverage Results" MODIFIED="1796980579237" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)" />
   </component>
 </project>

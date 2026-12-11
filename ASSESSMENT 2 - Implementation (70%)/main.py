@@ -14,13 +14,13 @@ quiz.db_add_question("question bla blab la?",
     3,3)
 """
 
-print(quiz.no_q())
+
 def main():
     quiz.start_quiz()
     exit(1)
 
 
-print(quiz.db_get(2))
+
 
 if __name__ == '__main__':
     main()

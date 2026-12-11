@@ -31,7 +31,7 @@ def start_quiz():
           f"Good luck!")
     for i in range(1,n):
         credit = False
-        print(f"{i+1}. {get_question(i)}\n"
+        print(f"{i}. {get_question(i)}\n"
               f"{get_options(i)}")
         credit = answer_handle(get_answer(i))
         if credit:
