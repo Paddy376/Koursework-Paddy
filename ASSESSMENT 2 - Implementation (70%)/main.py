@@ -1,6 +1,6 @@
-import math
+
 import quiz
-import sqlite3
+
 
 """
 quiz.db_add_question("question bla blab la?",

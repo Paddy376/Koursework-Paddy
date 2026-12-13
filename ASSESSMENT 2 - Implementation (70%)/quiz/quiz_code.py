@@ -29,7 +29,7 @@ def start_quiz():
     print(f"Welcome to the quiz!\n"
           f"There are {n} questions.\n"
           f"Good luck!")
-    for i in range(1,n):
+    for i in range(1,n+1):
         credit = False
         print(f"{i}. {get_question(i)}\n"
               f"{get_options(i)}")

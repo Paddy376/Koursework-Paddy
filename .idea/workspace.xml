@@ -4,11 +4,9 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="22b5de3e-b842-4d5e-8e87-221249704022" name="Changes" comment="Completed Quiz main loop, quiz is now playable!">
-      <change afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/README.md" afterDir="false" />
+    <list default="true" id="22b5de3e-b842-4d5e-8e87-221249704022" name="Changes" comment="Created README.md with basic descriptions">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/quiz_code.py" beforeDir="false" afterPath="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)/quiz/quiz_code.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,69 +40,90 @@
     &quot;assignee&quot;: &quot;Paddy376&quot;
   }
 }</component>
+  <component name="GitHubPullRequestState">{
+  &quot;prStates&quot;: [
+    {
+      &quot;id&quot;: {
+        &quot;id&quot;: &quot;PR_kwDOWOTxJM8AAAABWA72AQ&quot;,
+        &quot;number&quot;: 1
+      },
+      &quot;lastSeen&quot;: 1796981799014
+    }
+  ]
+}</component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/Paddy376/Koursework-Paddy.git&quot;,
     &quot;accountId&quot;: &quot;790b73ad-489b-4844-a0d4-e026a214bf6e&quot;
+  },
+  &quot;recentNewPullRequestHead&quot;: {
+    &quot;server&quot;: {
+      &quot;useHttp&quot;: false,
+      &quot;host&quot;: &quot;github.com&quot;,
+      &quot;port&quot;: null,
+      &quot;suffix&quot;: null
+    },
+    &quot;owner&quot;: &quot;Paddy376&quot;,
+    &quot;repository&quot;: &quot;Koursework-Paddy&quot;
   }
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000073991162" />
-      <entry key="MS500" value="1.0245515938472773" />
-      <entry key="S2" value="1.6353873118782682" />
-      <entry key="S5" value="2.591753666395622" />
-      <entry key="S10" value="3.4672296547005423" />
-      <entry key="S30" value="5.865112242418908" />
-      <entry key="S60" value="11.205285360324737" />
-      <entry key="M2" value="21.50501244422106" />
-      <entry key="M5" value="45.35728009016408" />
-      <entry key="M10" value="78.17158385211438" />
-      <entry key="M15" value="106.58754090819714" />
-      <entry key="M30" value="176.47515819518776" />
-      <entry key="H1" value="269.03804767539515" />
-      <entry key="H2" value="359.9126782060145" />
-      <entry key="H4" value="427.7195492378313" />
-      <entry key="D1" value="501.76808034031893" />
-      <entry key="W1" value="516.48273284575" />
+      <entry key="MS100" value="1.0000000000005116" />
+      <entry key="MS500" value="1.0034816816245975" />
+      <entry key="S2" value="1.242911045851955" />
+      <entry key="S5" value="1.5677784508647394" />
+      <entry key="S10" value="1.7535107507891254" />
+      <entry key="S30" value="1.9124450208388217" />
+      <entry key="S60" value="2.0769050693031943" />
+      <entry key="M2" value="3.093882470363401" />
+      <entry key="M5" value="12.716462648744972" />
+      <entry key="M10" value="39.33385219140886" />
+      <entry key="M15" value="67.41779203399116" />
+      <entry key="M30" value="141.80769671615576" />
+      <entry key="H1" value="244.58325441912132" />
+      <entry key="H2" value="348.6720666006099" />
+      <entry key="H4" value="428.0790436371191" />
+      <entry key="D1" value="516.273810425152" />
+      <entry key="W1" value="533.967745545088" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="4.672233272028812E-214" />
-      <entry key="S5" value="4.653822419520091E-86" />
-      <entry key="S10" value="2.1573382812236153E-43" />
-      <entry key="S30" value="6.262905768566222E-15" />
-      <entry key="S60" value="1.0006899872850984E-7" />
-      <entry key="M2" value="4.944040710805095E-4" />
-      <entry key="M5" value="0.10998515330650518" />
-      <entry key="M10" value="0.98754621594477" />
-      <entry key="M15" value="2.4703209216488395" />
-      <entry key="M30" value="7.605456862036561" />
-      <entry key="H1" value="15.298970874341023" />
-      <entry key="H2" value="22.916527327586557" />
-      <entry key="H4" value="28.536931248011424" />
-      <entry key="D1" value="34.60002686724236" />
-      <entry key="W1" value="35.79574119425613" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="2.589635415177568E-137" />
+      <entry key="S10" value="5.089002439749289E-69" />
+      <entry key="S30" value="1.796169622174744E-23" />
+      <entry key="S60" value="5.359018906081338E-12" />
+      <entry key="M2" value="3.6180528433388156E-6" />
+      <entry key="M5" value="0.015384777208155941" />
+      <entry key="M10" value="0.369348213484831" />
+      <entry key="M15" value="1.2823475867578689" />
+      <entry key="M30" value="5.479633328956594" />
+      <entry key="H1" value="12.98599745478472" />
+      <entry key="H2" value="21.11326287194595" />
+      <entry key="H4" value="27.39116744592191" />
+      <entry key="D1" value="34.364522603391684" />
+      <entry key="W1" value="35.760833109175316" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9592641264723394" />
-      <entry key="MS500" value="1.0160974943190422" />
-      <entry key="S2" value="1.6321261691237072" />
-      <entry key="S5" value="2.5897057806634063" />
-      <entry key="S10" value="3.465867912107642" />
-      <entry key="S30" value="5.864344878313761" />
-      <entry key="S60" value="11.204539585712897" />
-      <entry key="M2" value="21.50466390734128" />
-      <entry key="M5" value="45.462721609651084" />
-      <entry key="M10" value="79.14340358750984" />
-      <entry key="M15" value="109.03431297022865" />
-      <entry key="M30" value="184.04831126256715" />
-      <entry key="H1" value="284.3057833205" />
-      <entry key="H2" value="382.8060195665475" />
-      <entry key="H4" value="456.2420617008288" />
-      <entry key="D1" value="536.3651915791366" />
-      <entry key="W1" value="552.2780430154454" />
+      <entry key="MS100" value="5.33343586524853E-13" />
+      <entry key="MS500" value="0.0035614500810056625" />
+      <entry key="S2" value="0.3277940647890709" />
+      <entry key="S5" value="0.9402059131142052" />
+      <entry key="S10" value="1.3637053290031298" />
+      <entry key="S30" value="1.760587057127366" />
+      <entry key="S60" value="1.9972629061290719" />
+      <entry key="M2" value="3.0511776469922562" />
+      <entry key="M5" value="12.710958872132863" />
+      <entry key="M10" value="39.68570791578717" />
+      <entry key="M15" value="68.67967161377176" />
+      <entry key="M30" value="147.2596164478925" />
+      <entry key="H1" value="257.54042474827236" />
+      <entry key="H2" value="369.7627849860702" />
+      <entry key="H4" value="455.4557729480345" />
+      <entry key="D1" value="550.6353365664138" />
+      <entry key="W1" value="569.7281336432898" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -189,7 +208,7 @@
       <option name="presentableId" value="Default" />
       <updated>1796912957365</updated>
       <workItem from="1796912958585" duration="10779000" />
-      <workItem from="1796980434900" duration="1248000" />
+      <workItem from="1796980434900" duration="2558000" />
     </task>
     <task id="LOCAL-00001" summary="Begun Assignment 2, very rough question handle function, working SQL database made.">
       <option name="closed" value="true" />
@@ -279,7 +298,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796922593305</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="Created README.md with basic descriptions">
+      <option name="closed" value="true" />
+      <created>1796981711091</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1796981711091</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -297,7 +324,8 @@
     <MESSAGE value="made the quiz answer_handling function and made main quiz loop" />
     <MESSAGE value="made the quiz misc functions for retriving DB entries" />
     <MESSAGE value="Completed Quiz main loop, quiz is now playable!" />
-    <option name="LAST_COMMIT_MESSAGE" value="Completed Quiz main loop, quiz is now playable!" />
+    <MESSAGE value="Created README.md with basic descriptions" />
+    <option name="LAST_COMMIT_MESSAGE" value="Created README.md with basic descriptions" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Koursework_Paddy$main.coverage" NAME="main Coverage Results" MODIFIED="1796980579237" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ASSESSMENT 2 - Implementation (70%)" />
