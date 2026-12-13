@@ -30,7 +30,7 @@ def start_quiz():
           f"There are {n} questions.\n"
           f"Good luck!")
     for i in range(1,n+1):
-        credit = False
+
         print(f"{i}. {get_question(i)}\n"
               f"{get_options(i)}")
         credit = answer_handle(get_answer(i))
@@ -41,6 +41,6 @@ def start_quiz():
             print(f"Incorrect. Your score is {score}/{n}")
 
 
-
+    print(f"your final score is {score}/{n}!")
 
     return

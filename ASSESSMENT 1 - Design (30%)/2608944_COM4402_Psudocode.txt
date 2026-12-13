@@ -1,0 +1,62 @@
+STUDENT NUMBER: 2608944
+STUDENT NAME:   Patryk Puczek
+MODULE CODE:    COM4402
+MODULE TITLE:   Programming
+ASSIGNMENT:     Quiz Program Pseudocode (15% of module grade)
+================================================================================
+
+*** IMPORTANT SUBMISSION INSTRUCTIONS ***
+
+SAVE THIS FILE AS: YOUR_STUDENTNUMBER_COM4402_Pseudocode.txt
+Example: 2533125_COM4402_Pseudocode.txt
+
+Submit ONLY to the PSEUDOCODE Moodle submission link (NOT flowchart link).
+
+Requirements Checklist - Tick when complete:
+[x] Describes ALL 8 required components from assignment brief
+[x] Uses proper indentation for program structure
+[x] Written in plain English (no programming language syntax)
+[x] Data structures explicitly named (LIST, TUPLE, etc.)
+[x] File saved as .txt format (not Word/PDF)
+[x] Correct filename format used
+
+*** PROGRAM FLOW DESCRIPTION ***
+
+1. INITIALISATION
+   - Create lists to store quiz questions, multiple choice options, and correct answers
+   - Set score variable to zero
+   - Set question counter to start position
+
+2. MAIN PROGRAM LOOP
+   - Continue until all questions have been presented
+
+3. QUESTION PRESENTATION
+   - Display current question to user
+   - Show all four multiple choice options (A, B, C, D)
+
+4. USER INPUT
+   - Accept student's answer choice from keyboard
+
+5. ANSWER VALIDATION
+   - Compare user's selection against stored correct answer
+   - Decision: is answer correct or incorrect?
+
+6. SCORING PROCESS
+   - If correct: increment score by 1
+   - Display feedback message (correct/incorrect)
+
+7. ITERATION
+   - Move to next question in sequence
+   - Return to step 3 until loop completes
+
+8. PROGRAM TERMINATION
+   - Display final score out of total questions
+   - Calculate and show percentage score
+   - End program
+
+*** PSEUDOCODE STARTS BELOW THIS LINE ***
+
+An SQL Database is created such that each entry has a unique Integer identifier, a String question, a String of possible question answers, and the answer as a Natural Number.
+
+For all "i" in the range between 1 and 1+(number of questions), "i" is used to index the Data base, this results in the "i'th" Tuple to be dispensed. The Tuple is broken down into it's Question, Options and Answer components by referencing the 2nd, 3rd and 4th entries respectfully. The user is presented with the current question number "i", the question text itself, and the numbered multiple choice options. These are then used in the user input function: whilst there is no user input, try to get an Integer input from the user, on exception that the user doesn't enter a valid input, the users to told to try again with a valid answer. The user's answer is check against the correct answer, if this equality is True, the variable "score" is incremented by 1, else no point is added and the user is informed they answered incorrectly, and the loop continues onto the next "i". When all "i" are depleted, the quiz ends and the final score is displayed.
+
